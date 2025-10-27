@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/630882126323478372/c8521bc67c4d4d648a3b7b9ad2df9f16/artifacts
+end_time: 1761548579873
+entry_point_name: ''
+experiment_id: '630882126323478372'
+lifecycle_stage: active
+run_id: c8521bc67c4d4d648a3b7b9ad2df9f16
+run_name: ambitious-shrimp-57
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761548579162
+status: 3
+tags: []
+user_id: brijr

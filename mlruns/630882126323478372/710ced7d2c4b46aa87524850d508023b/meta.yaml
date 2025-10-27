@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/630882126323478372/710ced7d2c4b46aa87524850d508023b/artifacts
+end_time: 1761563795159
+entry_point_name: ''
+experiment_id: '630882126323478372'
+lifecycle_stage: active
+run_id: 710ced7d2c4b46aa87524850d508023b
+run_name: kindly-conch-194
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761563775676
+status: 3
+tags: []
+user_id: brijr

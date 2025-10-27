@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/0618b63b5cca4f9481d8aa095502ac5e/artifacts
+end_time: 1761548373027
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0618b63b5cca4f9481d8aa095502ac5e
+run_name: righteous-rat-611
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761548372885
+status: 3
+tags: []
+user_id: brijr

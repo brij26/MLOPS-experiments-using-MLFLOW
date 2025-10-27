@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/66b5207af22449e693a9e1073e95f727/artifacts
+end_time: 1761548355066
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 66b5207af22449e693a9e1073e95f727
+run_name: magnificent-worm-564
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761548353869
+status: 3
+tags: []
+user_id: brijr

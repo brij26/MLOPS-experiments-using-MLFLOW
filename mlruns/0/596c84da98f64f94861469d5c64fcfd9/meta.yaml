@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/596c84da98f64f94861469d5c64fcfd9/artifacts
+end_time: 1761548362848
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 596c84da98f64f94861469d5c64fcfd9
+run_name: adventurous-foal-271
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761548362257
+status: 3
+tags: []
+user_id: brijr
