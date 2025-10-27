@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/e913bf681f0642b8a15c89e61f0aefa4/artifacts
+end_time: 1761571819623
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: e913bf681f0642b8a15c89e61f0aefa4
+run_name: wistful-cod-570
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571819483
+status: 3
+tags: []
+user_id: brijr

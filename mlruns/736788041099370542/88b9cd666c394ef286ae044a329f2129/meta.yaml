@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/88b9cd666c394ef286ae044a329f2129/artifacts
+end_time: 1761571819187
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: 88b9cd666c394ef286ae044a329f2129
+run_name: bustling-quail-288
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571819082
+status: 3
+tags: []
+user_id: brijr

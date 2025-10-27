@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/41939d8235b94a89a15e6fbdc7450173/artifacts
+end_time: 1761571818501
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: 41939d8235b94a89a15e6fbdc7450173
+run_name: dazzling-hen-328
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571818411
+status: 3
+tags: []
+user_id: brijr

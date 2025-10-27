@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/e68a3c0cdea64b918591fcb7e66d7a2a/artifacts
+end_time: 1761571818964
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: e68a3c0cdea64b918591fcb7e66d7a2a
+run_name: fearless-lark-872
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571818830
+status: 3
+tags: []
+user_id: brijr

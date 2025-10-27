@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/a6bea50b3a464d9ca6f071b60fea3001/artifacts
+end_time: 1761571819077
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: a6bea50b3a464d9ca6f071b60fea3001
+run_name: delightful-lamb-972
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571818975
+status: 3
+tags: []
+user_id: brijr

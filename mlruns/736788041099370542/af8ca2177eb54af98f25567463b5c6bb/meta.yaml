@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/af8ca2177eb54af98f25567463b5c6bb/artifacts
+end_time: 1761571835935
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: af8ca2177eb54af98f25567463b5c6bb
+run_name: amazing-shark-556
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571801363
+status: 3
+tags: []
+user_id: brijr

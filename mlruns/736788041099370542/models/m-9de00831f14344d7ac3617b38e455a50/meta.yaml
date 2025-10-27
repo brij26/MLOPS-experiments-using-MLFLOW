@@ -1,0 +1,10 @@
+artifact_location: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/models/m-9de00831f14344d7ac3617b38e455a50/artifacts
+creation_timestamp: 1761571456306
+experiment_id: '736788041099370542'
+last_updated_timestamp: 1761571483841
+model_id: m-9de00831f14344d7ac3617b38e455a50
+model_type: null
+name: Randomforest-classifier
+source_run_id: fca25d3ef04f43e8bfbbd5380bd41cfc
+status: 2
+status_message: null

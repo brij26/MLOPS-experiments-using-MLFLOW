@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/34a2263eafa84f4991e2e787fde1bb96/artifacts
+end_time: 1761571818402
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: 34a2263eafa84f4991e2e787fde1bb96
+run_name: efficient-seal-142
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571818314
+status: 3
+tags: []
+user_id: brijr

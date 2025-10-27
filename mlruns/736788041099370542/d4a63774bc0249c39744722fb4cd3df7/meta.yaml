@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/d4a63774bc0249c39744722fb4cd3df7/artifacts
+end_time: 1761571819456
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: d4a63774bc0249c39744722fb4cd3df7
+run_name: auspicious-wasp-732
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571819228
+status: 3
+tags: []
+user_id: brijr

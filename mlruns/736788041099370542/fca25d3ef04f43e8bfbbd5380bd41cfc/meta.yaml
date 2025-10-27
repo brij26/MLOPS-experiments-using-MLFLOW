@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops/MLOPS-experiments-using-MLFLOW/mlruns/736788041099370542/fca25d3ef04f43e8bfbbd5380bd41cfc/artifacts
+end_time: 1761571483883
+entry_point_name: ''
+experiment_id: '736788041099370542'
+lifecycle_stage: active
+run_id: fca25d3ef04f43e8bfbbd5380bd41cfc
+run_name: shivering-steed-746
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761571437963
+status: 3
+tags: []
+user_id: brijr
